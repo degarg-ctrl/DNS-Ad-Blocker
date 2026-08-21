@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "ShieldDNS",
+    "slug": "shielddns",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": false,
+    "splash": { "backgroundColor": "#0A0A0F" },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#0A0A0F" },
+      "package": "com.devansh.shielddns"
+    }
+  }
+}
