@@ -14,7 +14,7 @@
 
 ## 📖 About
 
-ShieldDNS intercepts DNS queries at the network level, blocking 170,000+ ad, tracker, and malware domains **before they ever connect**. It works on every app — Chrome, Instagram, games, background services — because it operates below the application layer via Android's built-in **Private DNS** setting (no root, no VPN).
+ShieldDNS intercepts DNS queries at the network level, blocking 170,000+ ad, tracker, and malware domains **before they ever connect**. It works on every app - Chrome, Instagram, games, background services - because it operates below the application layer via Android's built-in **Private DNS** setting (no root, no VPN).
 
 It's two things:
 1. **A Node.js DNS server** that checks every domain lookup against an in-memory blocklist and returns `NXDOMAIN` for blocked domains or forwards to Google DNS (`8.8.8.8`) for everything else.
